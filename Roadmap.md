@@ -1,38 +1,38 @@
 [🇬🇧 English](Roadmap) | [🇻🇳 Tiếng Việt](Roadmap-VI)
 
-# Lộ trình phát triển
+# Roadmap
 
-Đây là tài liệu đề xuất kế hoạch, không có nghĩa tất cả các công việc dưới đây đã được triển khai. Hãy cập nhật các ô checkbox khi hoàn thành từng mục.
+This roadmap is a proposed planning document, not a claim that these tasks are already implemented. Update the checkboxes as work is completed.
 
-## Trạng thái hiện tại
+## Current baseline
 
-- [x] Đã có trang trình phát nhạc chính.
-- [x] Các nút bài trước / phát-tạm dừng / bài tiếp theo đã được kết nối với JavaScript.
-- [x] Đã có thanh tua và phần hiển thị thời gian phát.
-- [x] Đã có trang bảo trì và nhật ký phiên bản.
-- [ ] Hoàn thiện và kiểm tra toàn bộ tài liệu cùng tài nguyên playlist.
+- [x] Main music-player page exists.
+- [x] Previous / play-pause / next controls are wired in JavaScript.
+- [x] Seek bar and playback-time display are present.
+- [x] Maintenance and changelog pages exist.
+- [ ] Complete and verify all documentation and playlist assets.
 
-## Các bước phát triển đề xuất
+## Suggested next steps
 
-### Trải nghiệm trình phát
-- [ ] Cải thiện giao diện responsive cho điện thoại, máy tính bảng và máy tính.
-- [ ] Bổ sung trạng thái tải và thông báo lỗi âm thanh rõ ràng.
-- [ ] Cải thiện thanh tua bằng metadata và các sự kiện phát âm thanh.
-- [ ] Thêm điều khiển âm lượng và tắt tiếng.
-- [ ] Thêm chế độ lặp lại và phát ngẫu nhiên.
-- [ ] Bổ sung nhãn hỗ trợ accessibility và điều khiển bằng bàn phím.
+### Player experience
+- [ ] Improve responsive layout for mobile, tablet, and desktop.
+- [ ] Add clear loading and audio-error states.
+- [ ] Improve seek-bar behavior using audio metadata and playback events.
+- [ ] Add volume control and mute.
+- [ ] Add repeat and shuffle modes.
+- [ ] Add accessible labels and keyboard controls.
 
 ### Playlist
-- [ ] Kiểm tra dữ liệu từng bài hát trước khi tải.
-- [ ] Hiển thị thông báo phù hợp khi playlist trống.
-- [ ] Thêm tìm kiếm / lọc nếu dự án cần.
+- [ ] Validate playlist entries before loading.
+- [ ] Display a useful empty-playlist state.
+- [ ] Add search / filtering if the project requires it.
 
-### Chất lượng
-- [ ] Kiểm thử tất cả các trang trên những trình duyệt phổ biến.
-- [ ] Kiểm tra đường dẫn hình ảnh và âm thanh trên website đã triển khai.
-- [ ] Rà soát điều hướng và độ tương phản trên thiết bị di động.
-- [ ] Giữ `README.md`, Wiki và `changelog.html` đồng bộ.
+### Quality
+- [ ] Test all pages in major browsers.
+- [ ] Check image and audio paths on the deployed site.
+- [ ] Review mobile navigation and contrast.
+- [ ] Keep `README.md`, this wiki, and `changelog.html` synchronized.
 
-### Triển khai
-- [ ] Xác nhận nguồn GitHub Pages và workflow triển khai.
-- [ ] Kiểm tra URL đã triển khai sau mỗi lần phát hành.
+### Deployment
+- [ ] Confirm GitHub Pages source and deployment workflow.
+- [ ] Test the deployed URL after each release.
